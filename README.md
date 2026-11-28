@@ -8,7 +8,7 @@ A story co-op mod for *Mafia: The City of Lost Heaven* (2002). The host plays th
 
 **Online play over the internet works.** Depending on the quality of the connection, small momentary sync glitches can happen.
 
-**Current build:** 0.601 · **Patch notes:** [CHANGELOG.md](CHANGELOG.md)
+**Current build:** 0.601 · **Patch notes:** [CHANGELOG.md](CHANGELOG.md) · **Source code:** [grkmkplr-del/mafia-coop-dev](https://github.com/grkmkplr-del/mafia-coop-dev)
 
 ---
 
@@ -78,7 +78,7 @@ A story co-op mod for *Mafia: The City of Lost Heaven* (2002). The host plays th
 
 ## Availability
 
-The source code is **not public yet**. It is kept private while development continues and will be released under the MIT license once the mod reaches a stable, playable state.
+The source code is public under the MIT license: **[grkmkplr-del/mafia-coop-dev](https://github.com/grkmkplr-del/mafia-coop-dev)**. It also has the full technical development history and the install package.
 
 Watch ⭐ / 👁 this repository to get notified about releases.
 
@@ -88,6 +88,6 @@ Questions and suggestions are welcome in [Issues](../../issues).
 
 ## License
 
-© 2026 Görkem Köprülü. **All rights reserved** until the public release.
+[MIT](https://github.com/grkmkplr-del/mafia-coop-dev/blob/main/LICENSE) © 2026 Görkem Köprülü.
 
 *Not affiliated with 2K Games, Illusion Softworks or Hangar 13. Mafia is a trademark of its respective owners. No game files are included.*
