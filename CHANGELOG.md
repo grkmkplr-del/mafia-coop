@@ -4,6 +4,13 @@ Development history of the Mafia co-op mod. Every build was tested with two copi
 
 ---
 
+## 0.594 – 0.601 (2026-11-28): gunshot sounds, smoother race
+- **Gunshots are heard on both sides:** each player now hears the other player's shots, with the right weapon sound at the right place. Shots that arrive too late are skipped, so no sounds play out of sync.
+- **Race mission:** the other race cars move much more smoothly for the second player online, and the second player's camera stays at the normal view during the race.
+- Sarah's alley: the three men after the cutscene are a bit weaker in co-op.
+- A separate server program was tried for hosting and dropped again: the mod stays a single file, with nothing extra to run.
+- The install package now includes the recommended Mafia Widescreen Fix (optional, made by behar / ThirteenAG), already set up for co-op.
+
 ## 0.587 – 0.593 (2026-11-27): smoother online play, ping display
 - **The other player's Tommy moves much more smoothly** online: movement and animations are shown from a short buffer between real updates instead of jumping to each new position.
 - The car the other player drives is smoother, especially right after the game's full car updates.

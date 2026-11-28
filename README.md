@@ -8,7 +8,7 @@ A story co-op mod for *Mafia: The City of Lost Heaven* (2002). The host plays th
 
 **Online play over the internet works.** Depending on the quality of the connection, small momentary sync glitches can happen.
 
-**Current build:** 0.593 · **Patch notes:** [CHANGELOG.md](CHANGELOG.md)
+**Current build:** 0.601 · **Patch notes:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
